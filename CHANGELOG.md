@@ -5,6 +5,12 @@ All notable changes to `ai-workforce-core` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.0] - 2026-12-29
+
+### Added
+- **`handoff`**: Shared timestamp-bound `v1=` HMAC-SHA256 signing and constant-time verification (`sign_handoff_payload`, `verify_handoff_signature`, `build_handoff_headers`, `HandoffSignatureError`) matching `ai-workforce-platform`.
+- **`telemetry`**: Zero-dependency thread-safe Prometheus exposition registry (`WorkforceMetrics`, `render_prometheus_text`) and W3C `traceparent` helpers (`TraceContext`, `parse_traceparent`, `generate_traceparent`).
+
 ## [0.1.0] - 2026-12-27
 
 ### Added

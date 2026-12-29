@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "ai-workforce-core"
-version = "0.1.0"
+version = "0.2.0"
 description = "Shared Python core library for the self-hosted Autonomous AI Workforce suite: LLMRouter, PII redactor, SHA-256 audit chain, HTTP 409 HITL gates, SSRF guard, and RBAC/rate-limit middleware."
 readme = "README.md"
 license = { file = "LICENSE" }

@@ -1,4 +1,4 @@
-"""Shared core security, routing, audit, and HITL primitives for the AI Workforce suite."""
+"""Shared core security, routing, audit, HITL, handoff, and telemetry primitives."""
 
 from ai_workforce_core.audit import (
     GENESIS_HASH,
@@ -8,6 +8,16 @@ from ai_workforce_core.audit import (
     AuditVerificationResult,
     InMemoryAuditStore,
     compute_entry_hash,
+)
+from ai_workforce_core.handoff import (
+    DEFAULT_REPLAY_WINDOW_SECONDS,
+    SIGNATURE_HEADER,
+    SIGNATURE_PREFIX,
+    TIMESTAMP_HEADER,
+    HandoffSignatureError,
+    build_handoff_headers,
+    sign_handoff_payload,
+    verify_handoff_signature,
 )
 from ai_workforce_core.hitl import (
     ApprovalDecision,
@@ -62,12 +72,25 @@ from ai_workforce_core.ssrf import (
     SSRFGuard,
     validate_outbound_url,
 )
+from ai_workforce_core.telemetry import (
+    TRACEPARENT_HEADER,
+    TraceContext,
+    WorkforceMetrics,
+    generate_traceparent,
+    parse_traceparent,
+    render_prometheus_text,
+)
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 __all__ = [
     "ALL_CATEGORIES",
+    "DEFAULT_REPLAY_WINDOW_SECONDS",
     "GENESIS_HASH",
+    "SIGNATURE_HEADER",
+    "SIGNATURE_PREFIX",
+    "TIMESTAMP_HEADER",
+    "TRACEPARENT_HEADER",
     "AccessDeniedError",
     "AllProvidersFailedError",
     "ApprovalDecision",
@@ -84,6 +107,7 @@ __all__ = [
     "CircuitState",
     "HITLGate",
     "HITLRequiredError",
+    "HandoffSignatureError",
     "InMemoryAuditStore",
     "LLMMessage",
     "LLMRequest",
@@ -106,15 +130,23 @@ __all__ = [
     "SeparationOfDutiesError",
     "SlidingWindowRateLimiter",
     "TokenUsage",
+    "TraceContext",
     "UsageSummary",
+    "WorkforceMetrics",
     "__version__",
     "access_denied_exception_handler",
+    "build_handoff_headers",
     "compute_entry_hash",
+    "generate_traceparent",
     "hitl_exception_handler",
     "luhn_check",
+    "parse_traceparent",
     "rate_limit_exception_handler",
     "register_hitl_handler",
     "register_security_handlers",
+    "render_prometheus_text",
     "require_permission",
+    "sign_handoff_payload",
     "validate_outbound_url",
+    "verify_handoff_signature",
 ]
