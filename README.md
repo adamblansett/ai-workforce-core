@@ -13,6 +13,9 @@ Shared Python 3.11+ core library powering the self-hosted **Autonomous AI Workfo
 5. **`SSRFGuard`** — Outbound URL security validator blocking localhost, RFC 1918 private ranges, cloud IMDS (`169.254.169.254`, `fd00:ec2::254`, `metadata.google.internal`), IPv4-mapped IPv6 (`::ffff:127.0.0.1`), CGNAT (`100.64.0.0/10`), and DNS rebinding, with `httpx` request hooks.
 6. **`RBACPolicy` & `SlidingWindowRateLimiter`** — Deny-by-default RBAC with role inheritance/wildcards and tenant/IP sliding-window rate limiting with `Retry-After` headers and FastAPI/ASGI helpers.
 
+> **Important Library Disclaimer (No Compliance or Security Warranty):**
+> `ai-workforce-core`—including its LLM router, PII redaction utilities, audit chain, HITL gates, SSRF guard, and middleware helpers—is provided **"as is"**, without warranty of any kind, under the MIT License. Users are solely responsible for tenant isolation, secret management, HITL approval enforcement, and regulatory compliance in downstream applications.
+
 ---
 
 ## Installation
