@@ -15,6 +15,8 @@ Shared Python 3.11+ core library powering the self-hosted **Autonomous AI Workfo
 
 > **Important Library Disclaimer (No Compliance or Security Warranty):**
 > `ai-workforce-core`—including its LLM router, PII redaction utilities, audit chain, HITL gates, SSRF guard, and middleware helpers—is provided **"as is"**, without warranty of any kind, under the MIT License. Users are solely responsible for tenant isolation, secret management, HITL approval enforcement, and regulatory compliance in downstream applications.
+> **AI & Automated Output Notice:** AI models and automated tools can make mistakes—outputs may be inaccurate, incomplete, outdated, or hallucinated and do not constitute financial, investment, accounting, tax, legal, or other professional advice. Always verify results independently with a qualified professional before acting or relying on them.
+> **No Liability (Use at Your Own Risk):** Neither the author nor any contributors shall be held liable for any direct, indirect, incidental, consequential, financial, or other damages, losses, penalties, or decisions arising from the use of or reliance on this software or its outputs.
 
 ---
 
